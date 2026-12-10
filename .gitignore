@@ -1,0 +1,23 @@
+# Dependencias de Node (se regeneran con "npm install")
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Compilados de Java (se regeneran con javac)
+*.class
+out/
+target/
+bin/
+
+# Configuración de editores (cada quien la suya)
+.vscode/
+.idea/
+*.swp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Secretos y variables de entorno (nunca se suben)
+.env
+.env.local
