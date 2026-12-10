@@ -11,7 +11,7 @@ if (!fs.existsSync("public/index.html")) {
   process.exit(1);
 }
 
-// Lee un archivo como texto. Para la demo, de forma simple y bloqueante.
+// Lee un archivo como texto.
 const leer = (archivo) => fs.readFileSync(archivo, "utf8");
 
 const servidor = http.createServer((peticion, respuesta) => {
